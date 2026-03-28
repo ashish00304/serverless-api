@@ -1,0 +1,18 @@
+service: test-api
+
+frameworkVersion: "4"
+
+plugins:
+  - serverless-offline
+  
+provider:
+  name: aws
+  runtime: provided.al2
+
+functions:
+  sayhello:
+    handler: bootstrap
+    events:
+      - httpApi:
+          path: /
+          method: get

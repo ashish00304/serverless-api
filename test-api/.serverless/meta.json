@@ -1,0 +1,49 @@
+{
+  "/Users/ashishkushwaha/Documents/Golang/serverless-api/test-api/serverless.yml": {
+    "versionFramework": "4.33.0",
+    "servicePath": "/Users/ashishkushwaha/Documents/Golang/serverless-api/test-api/serverless.yml",
+    "serviceConfigFileName": "serverless.yml",
+    "service": {
+      "service": "test-api",
+      "frameworkVersion": "4",
+      "plugins": [
+        "serverless-offline"
+      ],
+      "provider": {
+        "name": "aws",
+        "runtime": "provided.al2"
+      },
+      "functions": {
+        "sayhello": {
+          "handler": "bootstrap",
+          "events": [
+            {
+              "httpApi": {
+                "path": "/",
+                "method": "get"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "provider": {
+      "name": "aws",
+      "runtime": "provided.al2"
+    },
+    "error": {
+      "message": "Unable to reach the Serverless API (fetch failed; Connect Timeout Error (attempted addresses: 54.172.204.7:443, timeout: 10000ms); code: UND_ERR_CONNECT_TIMEOUT).\nPlease verify your network connection and try again.",
+      "code": "AUTH_FAILED"
+    },
+    "serviceRawFile": "service: test-api\n\nframeworkVersion: \"4\"\n\nplugins:\n  - serverless-offline\n  \nprovider:\n  name: aws\n  runtime: provided.al2\n\nfunctions:\n  sayhello:\n    handler: bootstrap\n    events:\n      - httpApi:\n          path: /\n          method: get",
+    "command": [
+      "offline"
+    ],
+    "options": {},
+    "serviceProviderAwsCfStackId": null,
+    "serviceProviderAwsCfStackCreated": null,
+    "serviceProviderAwsCfStackUpdated": null,
+    "serviceProviderAwsCfStackStatus": null,
+    "serviceProviderAwsCfStackOutputs": null
+  }
+}
